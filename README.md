@@ -12,7 +12,6 @@ backend júnior** (ou fullstack júnior).
 - **[Formula One API](https://github.com/Adonis071/formula-one-api)** — API com Fastify e
   TypeScript, validação de entrada e status HTTP semânticos.
 
-  você implementou.
 
 ## 📚 Estudando agora
 Autenticação JWT · Testes automatizados (Vitest/Supertest) · CI/CD com GitHub Actions · Deploy
