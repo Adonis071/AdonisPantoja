@@ -6,11 +6,12 @@ Node.js e TypeScript e busco minha primeira oportunidade como **desenvolvedor
 backend júnior** (ou fullstack júnior).
 
 ## 🚀 Projetos em destaque
-- **[Podcast Manager](LINK)** — API REST com Node.js, TypeScript e PostgreSQL (Docker),
-  arquitetura em camadas (route → controller → service → repository).
-- **[Formula One API](LINK)** — API com Fastify e TypeScript, validação de entrada
-  e status HTTP semânticos.
-- **[SEU MELHOR PROJETO FULLSTACK](LINK)** — uma frase dizendo o que faz e o que
+- **[Podcast Manager](https://github.com/Adonis071/Podcast-Manager)** — API REST com Node.js,
+  TypeScript e PostgreSQL (Docker), arquitetura em camadas
+  (route → controller → service → repository).
+- **[Formula One API](https://github.com/Adonis071/formula-one-api)** — API com Fastify e
+  TypeScript, validação de entrada e status HTTP semânticos.
+
   você implementou.
 
 ## 📚 Estudando agora
